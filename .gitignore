@@ -1,0 +1,2 @@
+*.env*
+main_bank_app_backend/src/main/resources/application.properties.example
